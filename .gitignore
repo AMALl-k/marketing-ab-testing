@@ -1,0 +1,9 @@
+# Exclude raw data files
+*.csv
+
+# Python environment & cache
+__pycache__/
+*.pyc
+.env
+venv/
+.vscode/
